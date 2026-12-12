@@ -1,0 +1,7 @@
+id,name,email,contact_number,lead_time_days,credit_terms_days
+938a2450-c862-5184-8a93-8204f612c5b6,Sharma Traders,sharma.traders@example.com,9800000000,5,15
+e06a9595-86e1-578d-ad66-b53f11e683d4,Gupta Wholesale,gupta.wholesale@example.com,9800000001,4,21
+f93a7984-13bb-5f12-8826-df43615439f5,Delhi Dairy Co,delhi.dairy.co@example.com,9800000002,2,7
+b246a6db-ab0c-5f1b-b4f7-56222ff4386f,Festive Mart,festive.mart@example.com,9800000003,6,15
+c80a4e4a-149f-5de4-8ed4-e1480025e435,SnackCo Distributors,snackco.distributors@example.com,9800000004,3,21
+bee5aedd-f4a0-5d54-a0ce-157adfabd48b,CoolDrinks Agency,cooldrinks.agency@example.com,9800000005,3,10
